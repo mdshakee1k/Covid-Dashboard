@@ -55,3 +55,13 @@ The dashboard fetches data from the CCBP public APIs:
 - `https://apis.ccbp.in/covid19-timelines-data`
 
 Internet access is required for live data.
+
+## Deploy to GitHub Pages
+
+The GitHub Actions workflow builds and deploys the site when changes are pushed to `main` or `master`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+
+The project site will be available at:
+
+`https://mdshakee1k.github.io/Covid-Dashboard/`
+
+Routes use hash URLs, such as `https://mdshakee1k.github.io/Covid-Dashboard/#/about`, so refreshing a route works on GitHub Pages.
